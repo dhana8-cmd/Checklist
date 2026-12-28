@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checklist Rápida — Listas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="titulo-fila">
+        <h1 id="titulo-lista">General</h1>
+        <button type="button" id="btn-nueva-lista" class="btn-secundario">+ Nueva lista</button>
+      </div>
+      <p id="contador">0 de 0 completadas (0%)</p>
+      <div class="barra-fondo">
+        <div id="barra-progreso" class="barra-progreso"></div>
+      </div>
+    </header>
+
+    <section aria-label="Mis listas" class="listas-wrap">
+      <div id="tabs-listas" class="tabs-listas"></div>
+      <button type="button" id="btn-borrar-lista" class="btn-borrar-lista" title="Borrar lista actual">
+        Borrar lista actual
+      </button>
+    </section>
+
+    <section class="plantillas" aria-label="Plantillas">
+      <span class="etiqueta-sec">Plantillas (en esta lista):</span>
+      <button type="button" data-plantilla="estudio">Estudio</button>
+      <button type="button" data-plantilla="viaje">Viaje</button>
+      <button type="button" data-plantilla="compras">Compras</button>
+    </section>
+
+    <form id="form-tarea" class="form-tarea">
+      <input
+        type="text"
+        id="input-tarea"
+        placeholder="Escribe una tarea..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Agregar</button>
+    </form>
+
+    <section class="filtros" aria-label="Filtros">
+      <button type="button" class="filtro activo" data-filtro="todas">Todas</button>
+      <button type="button" class="filtro" data-filtro="pendientes">Pendientes</button>
+      <button type="button" class="filtro" data-filtro="hechas">Hechas</button>
+    </section>
+
+    <ul id="lista-tareas" class="lista-tareas"></ul>
+
+    <footer class="acciones">
+      <button type="button" id="btn-reiniciar">Desmarcar todas</button>
+      <button type="button" id="btn-limpiar" class="peligro">Vaciar tareas</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
